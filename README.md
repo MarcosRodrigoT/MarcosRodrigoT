@@ -136,7 +136,7 @@
 
 <p align="center">
     <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=marcosrodrigot&show_icons=true&rank_icon=github&theme=neon" />
+        <img height=200 align="center" src="https://github-readme-stats-psi-six-43.vercel.app/api?username=marcosrodrigot&show_icons=true&rank_icon=github&theme=neon" />
     </a>
 </p>
 
