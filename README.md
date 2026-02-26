@@ -143,6 +143,14 @@
 ### 🤝Connect with me
 
 <p align="left">
+    <a href="https://marcosrodrigot.github.io/">
+        <img
+            align="center"
+            src="icons/website.svg"
+            alt="Website"
+            width="40"
+        />
+    </a>
     <a href="https://www.linkedin.com/in/marcos-de-rodrigo-talavera-b0b5a4139/">
         <img
             align="center"
