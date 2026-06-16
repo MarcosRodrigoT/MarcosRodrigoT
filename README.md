@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Researcher;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&;ACfont=Fira%20Code&center=true&width=440&height=45%22">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Researcher%20%2F%20Research%20Engineer%2C%20PhD;Computer%20Vision%20%C2%B7%20Video%20Understanding%20%C2%B7%20Multimodal%20AI;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&font=Fira%20Code&center=true&width=600&height=45">
   </a>
 </p>
 
@@ -17,17 +17,21 @@
 
 <!-- <picture> <img align="right" src="images/working.webp" width="300"></picture> -->
 
-- 🎓 Telecommunication Engineer and PhD student at the Grupo de Tratamiento de Imágenes — Universidad Politécnica de Madrid
+AI Researcher / Research Engineer with a PhD in Communication Technologies and Systems, focused on computer vision, video understanding, and multimodal AI.
 
-- 🧪 Researching **Vision Transformers** & **Multimodal Generative Models** for face recognition and long‑form video summarization
+- 🔬 Working on computer vision, video understanding, vision-language models, and multimodal AI, with applications in face recognition, action recognition, and long-form video summarization
 
-- 👨‍🏫 University lecturer for Vision Analysis & Deep Learning and mentor of MSc theses
+- 🧠 Building end-to-end deep-learning pipelines: dataset creation, model training, experimentation, evaluation, and GPU-based deployment
 
-- 📝 Author of peer‑reviewed publications
+- 👨‍🏫 Teaching collaborator in computer vision and deep learning courses, and supervisor/mentor of MSc thesis projects
 
-- ✨ Outside the lab you’ll find me practicing tricking (extreme martial arts), boxing or planning my next trip across the globe
+- 📝 Author of peer-reviewed publications in face recognition, video summarization, action recognition, and multimodal AI
 
-- 📫 Reach me via email at [marcosrodrigo5@hotmail.com](marcosrodrigo5@hotmail.com)
+- 🛠️ Interested in AI research, applied science, research engineering, ML systems, and generative AI applications
+
+- ✨ Outside the lab you’ll find me practicing tricking (extreme martial arts), boxing, playing chess or planning my next trip across the globe
+
+- 📫 Reach me via email at [marcosrodrigo5@hotmail.com](mailto:marcosrodrigo5@hotmail.com)
 
 ## 🛠️ Tech Toolbox
 
@@ -151,7 +155,7 @@
             width="40"
         />
     </a>
-    <a href="https://www.linkedin.com/in/marcos-de-rodrigo-talavera-b0b5a4139/">
+    <a href="https://www.linkedin.com/in/marcos-rodrigo-talavera/">
         <img
             align="center"
             src="images/linkedin.svg"
