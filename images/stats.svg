@@ -12,8 +12,8 @@
 <rect x="0.5" y="0.5" width="339" height="194" rx="10" fill="url(#bg)" stroke="url(#edge)" stroke-opacity="0.8"/>
 <text x="24" y="34" class="t">GitHub stats</text>
 <text x="26" y="66" class="v" style="fill:#E524B5">★</text><text x="48" y="66" class="l">Stars on my repositories</text><text x="316" y="66" class="v" text-anchor="end">20</text>
-<text x="26" y="91" class="v" style="fill:#E524B5">◆</text><text x="48" y="91" class="l">Contributions in the last year</text><text x="316" y="91" class="v" text-anchor="end">633</text>
-<text x="26" y="116" class="v" style="fill:#E524B5">⇄</text><text x="48" y="116" class="l">Pull requests</text><text x="316" y="116" class="v" text-anchor="end">16</text>
+<text x="26" y="91" class="v" style="fill:#E524B5">◆</text><text x="48" y="91" class="l">Contributions in the last year</text><text x="316" y="91" class="v" text-anchor="end">635</text>
+<text x="26" y="116" class="v" style="fill:#E524B5">⇄</text><text x="48" y="116" class="l">Pull requests</text><text x="316" y="116" class="v" text-anchor="end">4</text>
 <text x="26" y="141" class="v" style="fill:#E524B5">▣</text><text x="48" y="141" class="l">Public repositories</text><text x="316" y="141" class="v" text-anchor="end">24</text>
 <text x="26" y="166" class="v" style="fill:#E524B5">●</text><text x="48" y="166" class="l">Followers</text><text x="316" y="166" class="v" text-anchor="end">13</text>
 </svg>
