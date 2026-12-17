@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="Banner" />
+  <img src="images/banner.png" alt="Marcos Rodrigo · AI Engineer" />
 </p>
 
 <h3 align="center">
@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Researcher%20%2F%20Research%20Engineer%2C%20PhD;Computer%20Vision%20%C2%B7%20Video%20Understanding%20%C2%B7%20Multimodal%20AI;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&font=Fira%20Code&center=true&width=600&height=45">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Engineer%20%40%20NeuralTrust%20%C2%B7%20PhD;AI%20Security%20%C2%B7%20LLM%20Guardrails%20%C2%B7%20NLP;Computer%20Vision%20%C2%B7%20Video%20Understanding%20%C2%B7%20Multimodal%20AI&font=Fira%20Code&center=true&width=640&height=45" alt="AI Engineer @ NeuralTrust · PhD">
   </a>
 </p>
 
@@ -17,21 +17,44 @@
 
 <!-- <picture> <img align="right" src="images/working.webp" width="300"></picture> -->
 
-AI Researcher / Research Engineer with a PhD in Communication Technologies and Systems, focused on computer vision, video understanding, and multimodal AI.
+AI Engineer at [**NeuralTrust**](https://neuraltrust.ai), where I build the detection models behind an AI security platform for LLM applications and agents. Before that, I did a PhD in Communication Technologies and Systems at Universidad Politécnica de Madrid (Cum Laude), researching computer vision, video understanding and multimodal AI.
 
-- 🔬 Working on computer vision, video understanding, vision-language models, and multimodal AI, with applications in face recognition, action recognition, and long-form video summarization
+- 🛡️ **Now:** building and improving transformer-based detectors (e.g. toxicity and sensitive-data detection) that screen the prompts, responses and tool calls of LLM applications in real time, from error analysis and data to retraining, benchmarking and release
 
-- 🧠 Building end-to-end deep-learning pipelines: dataset creation, model training, experimentation, evaluation, and GPU-based deployment
+- 🔬 **Research:** video summarization, action recognition, face recognition and vision-language models (CLIP), always end to end: datasets, training, evaluation and deployment
 
-- 👨‍🏫 Teaching collaborator in computer vision and deep learning courses, and supervisor/mentor of MSc thesis projects
+- 📝 **Publications** at CVPR Workshops, IEEE Access, Scientific Reports, Multimedia Systems, Multimedia Tools and Applications and AVSS ([see below](#-research))
 
-- 📝 Author of peer-reviewed publications in face recognition, video summarization, action recognition, and multimodal AI
+- 👨‍🏫 Taught computer vision and deep learning courses and mentored MSc thesis projects at UPM
 
-- 🛠️ Interested in AI research, applied science, research engineering, ML systems, and generative AI applications
+- 🤖 **Side projects:** local LLM agents (multi-agent workspace, paper summarizer, job monitor) and a GPU Kubernetes cluster for teaching and research
 
-- ✨ Outside the lab you’ll find me practicing tricking (extreme martial arts), boxing, playing chess or planning my next trip across the globe
+- ✨ Outside work you’ll find me practicing tricking (extreme martial arts), boxing, playing chess or planning my next trip across the globe
 
 - 📫 Reach me via email at [marcosrodrigo5@hotmail.com](mailto:marcosrodrigo5@hotmail.com)
+
+## 🔬 Research
+
+| Paper | Venue | Links |
+|---|---|---|
+| Broadcast-State-Guided Generation of Goal-Centered Soccer Highlights from Full-Length Match Videos | *Multimedia Systems*, 2026 (accepted) | [Code](https://github.com/MarcosRodrigoT/Soccer-Video-Summarization) |
+| ViMoCLIP: Augmenting Static CLIP Representations with Video Motion Cues for Animal Action Recognition | CVPR Workshops (CV4Animals), 2025 | [Paper](https://drive.google.com/file/d/15wg-Qa2BTQaaA3Sp4_TLIWpdL4QG0PMl/view) · [Code](https://github.com/MarcosRodrigoT/VIMO-CLIP) |
+| Text-Guided Sports Highlights: A CLIP-Based Framework for Automatic Video Summarization | *IEEE Access*, 2025 | [Paper](https://ieeexplore.ieee.org/document/11298698) · [Code](https://github.com/MarcosRodrigoT/SportCLIP) |
+| Comprehensive Comparison of Vision Transformers and Convolutional Neural Networks for Face Recognition Tasks | *Scientific Reports*, 2024 | [Paper](https://doi.org/10.1038/s41598-024-72254-w) · [Code](https://github.com/MarcosRodrigoT/ViT-Face-Recognition) |
+| Automatic Highlight Detection in Videos of Martial Arts Tricking | *Multimedia Tools and Applications*, 2024 | [Paper](https://link.springer.com/article/10.1007/s11042-023-16003-7) |
+| UPM-GTI-Face: A Dataset for the Evaluation of the Impact of Distance and Masks in Face Detection and Recognition Systems | IEEE AVSS, 2022 | [Paper](https://ieeexplore.ieee.org/abstract/document/9959558) |
+
+Full list on [Google Scholar](https://scholar.google.es/citations?user=IJwF3U4AAAAJ).
+
+## 🚀 Selected projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [PVS](https://github.com/MarcosRodrigoT/PVS) | Personalized video summarization: highlights of a specific athlete from full-length sports broadcasts (my PhD pipeline) | CLIP, face recognition, PyTorch |
+| [Olympus](https://github.com/marcos-openclaw/marcos-openclaw) | 24/7 local multi-agent workspace: planning, coding, task tracking and persistent memory, controlled from chat | OpenClaw, Claude, FastAPI, SQLite |
+| [Paper Copilot](https://github.com/MarcosRodrigoT/Paper-Copilot) | Local agent that turns a research paper (PDF) into a structured, Notion-ready summary | LangChain, Ollama, Streamlit |
+| [Job Finder](https://github.com/MarcosRodrigoT/Job-Finder) | Local-first job monitoring agent: crawls, normalizes and ranks postings with rules, embeddings and an LLM | LangGraph, FAISS, Ollama, Streamlit |
+| [GPU cluster](https://github.com/danifuertes/jupyterhub-ssr) | 17-node GPU Kubernetes cluster with JupyterHub for teaching and research at UPM (with a colleague) | Kubernetes, Docker, JupyterHub, NFS |
 
 ## 🛠️ Tech Toolbox
 
@@ -160,6 +183,14 @@ AI Researcher / Research Engineer with a PhD in Communication Technologies and S
             align="center"
             src="images/linkedin.svg"
             alt="Linkedin"
+            width="40"
+        />
+    </a>
+    <a href="https://scholar.google.es/citations?user=IJwF3U4AAAAJ">
+        <img
+            align="center"
+            src="images/scholar.svg"
+            alt="Google Scholar"
             width="40"
         />
     </a>
