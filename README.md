@@ -162,10 +162,10 @@ Full list on [Google Scholar](https://scholar.google.es/citations?user=IJwF3U4AA
 ## <picture><img src="images/statistics.gif" width="50px"></picture> Profile Statistics
 
 <p align="center">
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img height=200 align="center" src="https://github-readme-stats-psi-six-43.vercel.app/api?username=marcosrodrigot&show_icons=true&rank_icon=github&theme=neon" />
-    </a>
+    <img src="images/stats.svg" alt="GitHub stats" height="195" />
 </p>
+
+<!-- Generated every Monday by .github/workflows/stats.yml with the workflow's own token (nothing to renew). -->
 
 ### 🤝Connect with me
 
